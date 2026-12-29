@@ -10,7 +10,7 @@ See [RUNBOOK.md](RUNBOOK.md) for the full procedure: download, build, write the 
 
 ## Prebuilt files
 
-The [v8.00 release](https://github.com/nhat092005/smarc-rzv2l/releases/tag/v8.00) contains the SD card image, the cross-compilation toolchain, and the QSPI boot files. To use the image, download the `.wic.gz` and `.wic.bmap` files into one directory, then follow steps 6 and 7 of the runbook from that directory.
+The [v8.00 release](https://github.com/nhat092005/smarc-rzv2l/releases/tag/v8.00) contains the SD card image, the cross-compilation toolchain, the Docker build environment, and the QSPI boot files. To use the image, download the `.wic.gz` and `.wic.bmap` files into one directory, then follow steps 6 and 7 of the runbook from that directory.
 
 This build does **not** include the vendor CRU and DMA patches (runbook step 3.4).
 

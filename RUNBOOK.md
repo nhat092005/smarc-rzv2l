@@ -73,6 +73,12 @@ docker run -it --name=rzv2l_yocto \
   rz_ubuntu-22.04
 ```
 
+**Shortcut (non-vendor):** instead of `wget` and `docker build`, download `rz_ubuntu-22.04.docker.tar.gz` from the [v8.00 release](https://github.com/nhat092005/smarc-rzv2l/releases/tag/v8.00), load it, then run the `docker run` command above. The image has a fixed user with UID and GID 1000, so use it only if `id -u` and `id -g` both print `1000` on the host.
+
+```sh
+docker load -i rz_ubuntu-22.04.docker.tar.gz
+```
+
 (non-vendor) `TZ_VALUE` is read from `timedatectl` because some hosts have no `/etc/timezone`. The `-e` options keep the variables set inside the container.
 
 ## 3. Prepare the source `[CONTAINER]` [A]
